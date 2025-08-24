@@ -1,0 +1,16 @@
+<!-- Console Layout -->
+<div class="min-h-screen bg-gray-100">
+  <!-- Header -->
+  <app-header></app-header>
+  
+  <!-- Main layout with sidebar and content -->
+  <div class="flex">
+    <!-- Sidebar -->
+    <app-sidebar></app-sidebar>
+    
+    <!-- Main content area -->
+    <main class="flex-1 p-6">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>
